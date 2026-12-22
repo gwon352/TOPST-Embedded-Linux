@@ -1,0 +1,11 @@
+poky/meta
+poky/meta-poky
+poky/meta-yocto-bsp
+meta-gplv2
+meta-arm/meta-arm-toolchain
+meta-telechips-bsp
+meta-qt5
+meta-telechips/meta-core
+meta-telechips/meta-extra
+meta-telechips/meta-qt5
+meta-topst
